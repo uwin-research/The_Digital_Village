@@ -96,21 +96,41 @@ export const MODULES: ModuleData[] = [
         "blocks": [
           {
             "type": "text",
-            "text": "Just like getting a new pair of glasses, your device can be adjusted to fit your vision perfectly. Let's look at how Arthur made his tablet readable again."
+            "text": "Just like getting a new pair of glasses, your device can be adjusted to fit your vision perfectly. Let's look at how Arthur made his phone readable again."
           },
           {
             "type": "text",
-            "text": "To change your text size, go to Settings > Display > Text Size. Use the slider at the bottom to find your comfort zone.",
-            "contextualTip": "“Settings” is the grey gear app. Inside Display, Text Size is a slider—move it slowly until reading feels easy. You can always move it back."
+            "text": "Path: Settings → Display & Brightness → Text Size",
+            "contextualTip": "“Settings” is the grey gear app. Inside Display & Brightness, Text Size is a slider—move it slowly until reading feels easy. You can always move it back."
+          },
+          {
+            "type": "text",
+            "text": "Open Settings: Tap the grey gear icon on your Home Screen."
+          },
+          {
+            "type": "text",
+            "text": "Go to Display & Brightness: Scroll down and tap Display & Brightness."
+          },
+          {
+            "type": "text",
+            "text": "Open Text Size: Tap Text Size."
+          },
+          {
+            "type": "text",
+            "text": "Adjust the Slider: Drag the slider to the right to make text bigger, or to the left to make it smaller."
+          },
+          {
+            "type": "text",
+            "text": "Make Text Bold: Go back to Display & Brightness and turn on Bold Text for thicker, easier-to-read letters."
           },
           {
             "type": "media",
             "slot": {
               "type": "video",
               "description": "",
-              "label": "Arthur's Tablet Text Size Walkthrough",
-              "alt": "Arthur's tablet text size walkthrough video.",
-              "src": "/arthur-tablet-text-solution.mp4"
+              "label": "Video Guide: Make Text Bigger and Bolder",
+              "alt": "Video guide showing how to change Text Size and turn on Bold Text on an iPhone.",
+              "src": "/section1.mp4?v=2"
             }
           }
         ]
@@ -157,21 +177,29 @@ export const MODULES: ModuleData[] = [
             "text": "The biggest secret in technology? Everyone makes mistakes. Here is your 'Escape Plan' for when you get stuck."
           },
           {
-            "type": "media",
-            "slot": {
-              "type": "infographic",
-              "description": "A 'Safety Toolkit' graphic showing three icons: 1. The Back Arrow (<), 2. The Home Button/Bar, 3. The Power Button."
-            }
+            "type": "text",
+            "text": "Tap the Back Arrow: If you open the wrong page, tap the Back arrow (<) at the top-left of the screen to return to where you were."
           },
           {
             "type": "text",
-            "text": "If you click a link by accident or a weird window pops up, simply tap the Back Button or the Home Bar to return to safety. If the screen freezes, a simple 'Restart' is like a quick nap for your phone—it wakes up refreshed and ready to work."
+            "text": "Or Swipe to Go Back: Place your finger on the left edge of the screen and swipe toward the right."
+          },
+          {
+            "type": "text",
+            "text": "Search Instead of Hunting: In Settings, tap the Search box and type what you are looking for, such as “Display”. Then tap the result you want."
+          },
+          {
+            "type": "text",
+            "text": "Restart if Frozen: If the screen freezes, a restart is like a quick nap for your phone—it wakes up refreshed and ready to work."
           },
           {
             "type": "media",
             "slot": {
               "type": "video",
-              "description": "Live-action video of a hand demonstrating how to hold the side buttons to trigger the 'Power Off' slider."
+              "description": "",
+              "label": "Video Guide: Getting Back on Track",
+              "alt": "Video guide showing how to go back after tapping the wrong option, and how to use the Settings search box on an iPhone.",
+              "src": "/section3.mp4"
             }
           }
         ]
@@ -181,13 +209,36 @@ export const MODULES: ModuleData[] = [
         "blocks": [
           {
             "type": "text",
-            "text": "Arthur can now read his grandson's messages without a magnifying glass. By turning on Dark Mode and increasing the font, the tablet is no longer an enemy—it's a bridge to his family."
+            "text": "Arthur can now read his grandson's messages without a magnifying glass. By turning on Dark Mode and increasing the font, the phone is no longer an enemy—it's a bridge to his family."
+          },
+          {
+            "type": "text",
+            "text": "Path: Settings → Display & Brightness → Appearance"
+          },
+          {
+            "type": "text",
+            "text": "Open Display & Brightness: Open Settings, then tap Display & Brightness."
+          },
+          {
+            "type": "text",
+            "text": "Choose Light or Dark: Under Appearance, tap Dark for a dark screen with light text, or Light for the standard look."
+          },
+          {
+            "type": "text",
+            "text": "Switch Automatically: Turn on Automatic, then tap Options to choose Sunset to Sunrise or a Custom Schedule."
+          },
+          {
+            "type": "text",
+            "text": "Adjust Brightness: Drag the Brightness slider to the right for a brighter screen, or to the left to dim it."
           },
           {
             "type": "media",
             "slot": {
-              "type": "image",
-              "description": "A warm, high-quality photo of a senior smiling while looking at a tablet, clearly showing large, readable text on the screen."
+              "type": "video",
+              "description": "",
+              "label": "Video Guide: Dark Mode and Brightness",
+              "alt": "Video guide showing how to switch between Light and Dark mode, schedule it automatically, and adjust brightness on an iPhone.",
+              "src": "/section4.mp4"
             }
           }
         ]

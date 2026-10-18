@@ -175,6 +175,8 @@ export default function ModulePage() {
   const isSuspicious = baseSlug === "scams-phishing";
   const isUpdates = baseSlug === "software-updates";
   const isGettingComfortable = baseSlug === "getting-comfortable";
+  /** iOS module 1 task sections (text size, mistakes, dark mode) use the module 2 path + steps + video layout. */
+  const comfortableTaskSections = isGettingComfortable && moduleData.platform === "ios" ? [0, 2, 3] : [];
   const isFirstLineOfDefence = baseSlug === "first-line-of-defence";
   const isPasswordsLoggingIn = baseSlug === "passwords-logging-in";
   const isTwoFactorAuth = baseSlug === "two-factor-auth";
@@ -739,6 +741,7 @@ export default function ModulePage() {
               className="scroll-mt-28 rounded-xl border-2 border-[var(--border)] bg-white p-6 shadow-sm"
             >
               {!(isFirstLineOfDefence && [0, 2, 3, 4].includes(sectionIdx)) &&
+                !comfortableTaskSections.includes(sectionIdx) &&
                 !isTwoFactorAuth &&
                 !isAppPermissions &&
                 renderSectionHeadingWithTip(
@@ -938,7 +941,8 @@ export default function ModulePage() {
                       </div>
                     );
                   })()
-                ) : isFirstLineOfDefence && [3, 4].includes(sectionIdx) ? (
+                ) : (isFirstLineOfDefence && [3, 4].includes(sectionIdx)) ||
+                  comfortableTaskSections.includes(sectionIdx) ? (
                   renderDefenceSplitSection(section, sectionIdx)
                 ) : (isTwoFactorAuth && sectionIdx === 1) || (isAppPermissions && sectionIdx === 2) ? (
                   taskPathWithVideo(section, sectionIdx)
