@@ -127,10 +127,10 @@ export const MODULES: ModuleData[] = [
             "type": "media",
             "slot": {
               "type": "video",
-              "description": "",
+              "description": "A slow-paced screen recording of an iPhone. It follows the path: Settings > Display & Brightness > Text Size, drags the slider to make text bigger, then goes back and turns on Bold Text.",
               "label": "Video Guide: Make Text Bigger and Bolder",
               "alt": "Video guide showing how to change Text Size and turn on Bold Text on an iPhone.",
-              "src": "/section1.mp4?v=2"
+              "src": "/module1section1.mp4"
             }
           }
         ]
@@ -199,7 +199,7 @@ export const MODULES: ModuleData[] = [
               "description": "",
               "label": "Video Guide: Getting Back on Track",
               "alt": "Video guide showing how to go back after tapping the wrong option, and how to use the Settings search box on an iPhone.",
-              "src": "/section3.mp4"
+              "src": "/section3-getting-around-settings-detailed.mp4"
             }
           }
         ]
@@ -238,7 +238,7 @@ export const MODULES: ModuleData[] = [
               "description": "",
               "label": "Video Guide: Dark Mode and Brightness",
               "alt": "Video guide showing how to switch between Light and Dark mode, schedule it automatically, and adjust brightness on an iPhone.",
-              "src": "/section4.mp4"
+              "src": "/section1-display-brightness-detailed.mp4"
             }
           }
         ]
@@ -345,9 +345,9 @@ export const MODULES: ModuleData[] = [
             "slot": {
               "type": "video",
               "description": "",
-              "label": "Video Guide: Set Your Passcode",
-              "alt": "Video guide showing how to set up an iPhone passcode.",
-              "src": "/module-2-passcode-guide.mp4"
+              "label": "Video Guide: Change Your Passcode",
+              "alt": "Video guide showing how to open Face ID & Passcode on an iPhone, enter the current passcode, then enter and verify a new one, with practice rounds.",
+              "src": "/passcode-guide-detailed.mp4"
             }
           }
         ]
@@ -384,9 +384,9 @@ export const MODULES: ModuleData[] = [
             "slot": {
               "type": "video",
               "description": "Video guide showing the Face ID setup steps.",
-              "label": "Video Guide: Face ID Circle Movement",
-              "alt": "Video guide showing how to set up Face ID on an iPhone.",
-              "src": "/module-2-face-id-guide.mp4"
+              "label": "Video Guide: Set Up Face ID",
+              "alt": "Video guide showing how to set up Face ID on an iPhone: open Face ID & Passcode, start setup, move your head slowly to complete the circle, and finish.",
+              "src": "/face-id-guide-detailed.mp4"
             }
           }
         ]
@@ -420,8 +420,8 @@ export const MODULES: ModuleData[] = [
               "type": "video",
               "description": "Video guide showing how to set Auto-Lock on an iPhone.",
               "label": "Video Guide: Set Auto-Lock",
-              "alt": "Video guide showing the Auto-Lock settings steps on an iPhone.",
-              "src": "/module-2-auto-lock-guide.mp4"
+              "alt": "Video guide showing how to open Display & Brightness on an iPhone, tap Auto-Lock, and choose 1 Minute.",
+              "src": "/auto-lock-drill-detailed.mp4"
             }
           }
         ]
@@ -526,7 +526,8 @@ export const MODULES: ModuleData[] = [
               "type": "video",
               "description": "A slow-paced screen recording of an iPhone. A finger taps the name at the top, selects Sign-In & Security, and toggles Two-Factor Authentication to On. A 1.5-second pause shows the 6-digit code arriving as a notification.",
               "label": "Video Guide: Turn On 2FA for Apple ID",
-              "alt": "Video guide showing how to turn on two-factor authentication for Apple ID on an iPhone."
+              "alt": "Video guide showing how to open your Apple Account on an iPhone, go to Sign-In & Security, open Two-Factor Authentication, add a trusted phone number, and enter the verification code.",
+              "src": "/module3-two-factor-authentication.mp4"
             }
           }
         ]
@@ -563,8 +564,9 @@ export const MODULES: ModuleData[] = [
             "slot": {
               "type": "video",
               "description": "A screen recording of a login page asking for a 2FA code. A text message arrives at the top of the screen. Above the iPhone keyboard, a grey box appears with the code. The finger taps the box, and the numbers automatically fill into the website.",
-              "label": "Video Guide: Automatic 2FA Code from Messages",
-              "alt": "Video guide showing 2FA code suggested above the keyboard from Messages and filling the login field."
+              "label": "Video Guide: 2FA in Your Daily Life",
+              "alt": "Video guide showing when to trust a browser on a home computer, why to choose Not Now on a public computer, how to turn on AutoFill on an iPhone, and how to tap the From Messages code above the keyboard to fill it in.",
+              "src": "/module3-section3-2fa-daily-life.mp4"
             }
           }
         ]
@@ -1104,9 +1106,9 @@ export const MODULES: ModuleData[] = [
             "slot": {
               "type": "video",
               "description": "",
-              "label": "Video Guide: Set Your Passcode",
-              "alt": "Video guide showing how to set up an iPhone passcode.",
-              "src": "/module-2-passcode-guide.mp4"
+              "label": "Video Guide: Change Your Passcode",
+              "alt": "Video guide showing how to open Face ID & Passcode on an iPhone, enter the current passcode, then enter and verify a new one, with practice rounds.",
+              "src": "/passcode-guide-detailed.mp4"
             }
           }
         ]
@@ -1143,9 +1145,9 @@ export const MODULES: ModuleData[] = [
             "slot": {
               "type": "video",
               "description": "Video guide showing the Face ID setup steps.",
-              "label": "Video Guide: Face ID Circle Movement",
-              "alt": "Video guide showing how to set up Face ID on an iPhone.",
-              "src": "/module-2-face-id-guide.mp4"
+              "label": "Video Guide: Set Up Face ID",
+              "alt": "Video guide showing how to set up Face ID on an iPhone: open Face ID & Passcode, start setup, move your head slowly to complete the circle, and finish.",
+              "src": "/face-id-guide-detailed.mp4"
             }
           }
         ]
@@ -1179,8 +1181,8 @@ export const MODULES: ModuleData[] = [
               "type": "video",
               "description": "Video guide showing how to set Auto-Lock on an iPhone.",
               "label": "Video Guide: Set Auto-Lock",
-              "alt": "Video guide showing the Auto-Lock settings steps on an iPhone.",
-              "src": "/module-2-auto-lock-guide.mp4"
+              "alt": "Video guide showing how to open Display & Brightness on an iPhone, tap Auto-Lock, and choose 1 Minute.",
+              "src": "/auto-lock-drill-detailed.mp4"
             }
           }
         ]
