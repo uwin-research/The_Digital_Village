@@ -79,7 +79,7 @@ export const MODULES: ModuleData[] = [
       },
       {
         "id": "2",
-        "text": "Navigating Without Fear: Practice tap, swipe, and long-press gestures."
+        "text": "Navigating Without Fear: Tap to open an app, swipe to turn the page, and long-press for extra options."
       },
       {
         "id": "3",
@@ -130,7 +130,7 @@ export const MODULES: ModuleData[] = [
               "description": "A slow-paced screen recording of an iPhone. It follows the path: Settings > Display & Brightness > Text Size, drags the slider to make text bigger, then goes back and turns on Bold Text.",
               "label": "Video Guide: Make Text Bigger and Bolder",
               "alt": "Video guide showing how to change Text Size and turn on Bold Text on an iPhone.",
-              "src": "/module1section1.mp4"
+              "src": "/module1_section1.mp4"
             }
           }
         ]
@@ -140,32 +140,37 @@ export const MODULES: ModuleData[] = [
         "blocks": [
           {
             "type": "text",
-            "text": "Your screen responds to your touch. There are three 'magic moves' you need to know to move around confidently."
+            "text": "Every app on your iPhone is controlled with three simple finger movements. Once you know them, you'll know how to open an app, turn a page, or find more options."
+          },
+          {
+            "type": "text",
+            "text": "The Tap (to open an app): Touch an app icon once, quickly and lightly, then lift your finger. For example, tap Notes and it opens."
+          },
+          {
+            "type": "text",
+            "text": "The Swipe (to turn the page): Place your finger on the screen and slide it left or right in one smooth, steady motion. On the Home Screen, this moves you to the next page of apps."
+          },
+          {
+            "type": "text",
+            "text": "The Long-Press (for extra options): Touch an app icon and keep your finger still for about a second. A menu pops up with choices such as Share App, Edit Home Screen, and Remove App."
+          },
+          {
+            "type": "text",
+            "text": "Opened a menu by accident? You don't have to choose anything. Tap an empty spot on the screen and the menu closes."
+          },
+          {
+            "type": "text",
+            "text": "Don't be afraid to touch the screen! It is designed to be sturdy. Try swiping left and right on your Home Screen now."
           },
           {
             "type": "media",
             "slot": {
-              "type": "slideshow",
-              "description": "Slideshow / Carousel",
-              "slides": [
-                {
-                  "title": "The Tap",
-                  "text": "An illustration of a finger tapping an icon once. To open an app."
-                },
-                {
-                  "title": "The Swipe",
-                  "text": "An arrow showing a finger sliding across the glass. To turn the page."
-                },
-                {
-                  "title": "The Long-Press",
-                  "text": "A finger holding down until a menu pops up. For extra options."
-                }
-              ]
+              "type": "video",
+              "description": "An animated iPhone guide to touch gestures. A finger taps the Notes icon to open it, swipes left across the Home Screen to turn to the next page, then long-presses the Camera icon to show a menu with Share App, Edit Home Screen, and Remove App. It ends with quick tips: tap lightly, keep swipes smooth, and hold still to long-press.",
+              "label": "Video Guide: Tap, Swipe, and Long-Press",
+              "alt": "Video guide showing the three touch gestures on an iPhone: tapping an app to open it, swiping to change Home Screen pages, and long-pressing an app icon for more options.",
+              "src": "/module1_section2.mp4"
             }
-          },
-          {
-            "type": "text",
-            "text": "Don't be afraid to touch the screen! It is designed to be sturdy. Try swiping left and right on your home screen now."
           }
         ]
       },
@@ -189,17 +194,13 @@ export const MODULES: ModuleData[] = [
             "text": "Search Instead of Hunting: In Settings, tap the Search box and type what you are looking for, such as “Display”. Then tap the result you want."
           },
           {
-            "type": "text",
-            "text": "Restart if Frozen: If the screen freezes, a restart is like a quick nap for your phone—it wakes up refreshed and ready to work."
-          },
-          {
             "type": "media",
             "slot": {
               "type": "video",
               "description": "",
               "label": "Video Guide: Getting Back on Track",
               "alt": "Video guide showing how to go back after tapping the wrong option, and how to use the Settings search box on an iPhone.",
-              "src": "/section3-getting-around-settings-detailed.mp4"
+              "src": "/module1_section3.mp4"
             }
           }
         ]
@@ -238,7 +239,7 @@ export const MODULES: ModuleData[] = [
               "description": "",
               "label": "Video Guide: Dark Mode and Brightness",
               "alt": "Video guide showing how to switch between Light and Dark mode, schedule it automatically, and adjust brightness on an iPhone.",
-              "src": "/section1-display-brightness-detailed.mp4"
+              "src": "/module1_section4.mp4"
             }
           }
         ]
@@ -310,15 +311,15 @@ export const MODULES: ModuleData[] = [
         ]
       },
       {
-        "title": "Section 3: Task: Setting Up Your Passcode (iPhone)",
+        "title": "Section 3: Task: Changing Your Passcode (iPhone)",
         "blocks": [
           {
             "type": "text",
-            "text": "For Elena, setting a passcode is like locking the front door of her home. It gives her peace of mind that if her phone is lost or left behind, her private information stays protected."
+            "text": "For Elena, her passcode is the key to her front door. If she thinks someone else might know it, or it's too easy to guess, she changes it—so her private information stays protected."
           },
           {
             "type": "text",
-            "text": "Path: Settings → Face ID & Passcode → Turn Passcode On"
+            "text": "Path: Settings → Face ID & Passcode → Change Passcode"
           },
           {
             "type": "text",
@@ -326,19 +327,31 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Go to Face ID & Passcode: Scroll down and tap Face ID & Passcode."
+            "text": "Go to Face ID & Passcode: Scroll down and tap Face ID & Passcode, then enter your current passcode to open it."
           },
           {
             "type": "text",
-            "text": "Turn Passcode On: Tap on Turn Passcode On to begin setting up your passcode."
+            "text": "Tap Change Passcode: Scroll down and tap Change Passcode."
           },
           {
             "type": "text",
-            "text": "Create a Passcode: Enter a 6-digit passcode of your choice when prompted."
+            "text": "Enter Your Current Passcode: Type the passcode you use now to unlock your iPhone."
           },
           {
             "type": "text",
-            "text": "Tip: Avoid easy ones like 000000, 123456, or your birth year."
+            "text": "Enter a New Passcode: Type a new 6-digit passcode. To pick a 4-digit or custom code instead, tap Passcode Options."
+          },
+          {
+            "type": "text",
+            "text": "Verify Your New Passcode: Type the new passcode again. When you see \"Passcode Changed\", you're done."
+          },
+          {
+            "type": "text",
+            "text": "Forgot the new one? For the next 72 hours, your old passcode can be used to reset it."
+          },
+          {
+            "type": "text",
+            "text": "Tip: Keep it private, and avoid easy ones like 000000, 123456, or your birth year."
           },
           {
             "type": "media",
@@ -347,7 +360,7 @@ export const MODULES: ModuleData[] = [
               "description": "",
               "label": "Video Guide: Change Your Passcode",
               "alt": "Video guide showing how to open Face ID & Passcode on an iPhone, enter the current passcode, then enter and verify a new one, with practice rounds.",
-              "src": "/passcode-guide-detailed.mp4"
+              "src": "/module2_section3.mp4"
             }
           }
         ]
@@ -361,7 +374,7 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Path: Settings → Face ID & Passcode → Reset Face ID → Set up Face ID"
+            "text": "Path: Settings → Face ID & Passcode → Set Up Face ID"
           },
           {
             "type": "text",
@@ -369,15 +382,19 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Go to Face ID & Passcode: Scroll down and tap Face ID & Passcode."
+            "text": "Go to Face ID & Passcode: Scroll down and tap Face ID & Passcode, then enter your current passcode to open it."
           },
           {
             "type": "text",
-            "text": "Reset Face ID: Tap Reset Face ID, then select Set Up Face ID."
+            "text": "Tap Set Up Face ID: If Face ID is already set up, tap Reset Face ID first, then tap Set Up Face ID."
           },
           {
             "type": "text",
-            "text": "Follow the On-Screen Instructions: Follow the instructions on the screen to scan your face and complete the setup."
+            "text": "Scan Your Face: Position your face within the frame, then move your head slowly in a circle until the circle is complete. Your iPhone asks you to do this twice."
+          },
+          {
+            "type": "text",
+            "text": "Choose a Mask Option: Tap Use Face ID with a Mask or Don't Use Face ID with a Mask. When you see \"Face ID is Now Set Up\", you're done."
           },
           {
             "type": "media",
@@ -386,7 +403,7 @@ export const MODULES: ModuleData[] = [
               "description": "Video guide showing the Face ID setup steps.",
               "label": "Video Guide: Set Up Face ID",
               "alt": "Video guide showing how to set up Face ID on an iPhone: open Face ID & Passcode, start setup, move your head slowly to complete the circle, and finish.",
-              "src": "/face-id-guide-detailed.mp4"
+              "src": "/module2_section4.mp4"
             }
           }
         ]
@@ -412,7 +429,7 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Choose Auto-Lock Time: Select 30 Seconds or 1 Minute as your preferred screen lock time."
+            "text": "Choose Auto-Lock Time: Tap 1 Minute. A check mark shows your choice. (30 Seconds works too—just avoid Never.)"
           },
           {
             "type": "media",
@@ -421,7 +438,7 @@ export const MODULES: ModuleData[] = [
               "description": "Video guide showing how to set Auto-Lock on an iPhone.",
               "label": "Video Guide: Set Auto-Lock",
               "alt": "Video guide showing how to open Display & Brightness on an iPhone, tap Auto-Lock, and choose 1 Minute.",
-              "src": "/auto-lock-drill-detailed.mp4"
+              "src": "/module2_section5.mp4"
             }
           }
         ]
@@ -502,32 +519,32 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Turn On Two-Factor Authentication: Tap Two-Factor Authentication."
+            "text": "Open Two-Factor Authentication: Tap Two-Factor Authentication. If it is already on, you'll see your trusted devices listed under Verify Using."
           },
           {
             "type": "text",
-            "text": "Add a Trusted Phone Number: Enter a trusted phone number where you will receive verification codes, then tap Next."
+            "text": "Add a Trusted Phone Number: Tap Add a Trusted Phone Number. Type the phone number where you want to get codes, choose Text message, then tap Continue."
           },
           {
             "type": "text",
-            "text": "Receive Verification Code: A verification code will be sent to your trusted phone number."
+            "text": "Receive Verification Code: A text message with a 6-digit code pops up at the top of the screen."
           },
           {
             "type": "text",
-            "text": "Enter the Verification Code: Enter the code on your iPhone to verify."
+            "text": "Enter the Verification Code: Type the 6 digits into the Enter Verification Code boxes."
           },
           {
             "type": "text",
-            "text": "Setup Complete: Two-factor authentication is now turned on, and your iPhone is set as a trusted device."
+            "text": "Setup Complete: A green check mark and \"Verified\" appear. Your trusted phone number has been added, and 2FA will send your codes there."
           },
           {
             "type": "media",
             "slot": {
               "type": "video",
-              "description": "A slow-paced screen recording of an iPhone. A finger taps the name at the top, selects Sign-In & Security, and toggles Two-Factor Authentication to On. A 1.5-second pause shows the 6-digit code arriving as a notification.",
+              "description": "A screen recording of an iPhone. It opens Settings, taps the name at the top, selects Sign-In & Security, then Two-Factor Authentication. It taps Add a Trusted Phone Number, types a number, chooses Text message, and taps Continue. A text message with a 6-digit code arrives, the code is typed in, and Verified appears. It ends with quick tips: never share your codes, add a backup number, and keep your number current.",
               "label": "Video Guide: Turn On 2FA for Apple ID",
               "alt": "Video guide showing how to open your Apple Account on an iPhone, go to Sign-In & Security, open Two-Factor Authentication, add a trusted phone number, and enter the verification code.",
-              "src": "/module3-two-factor-authentication.mp4"
+              "src": "/module3_section2.mp4"
             }
           }
         ]
@@ -549,7 +566,7 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Safety Tip: Sam should never click \"Trust\" on a public computer, like the ones at the library."
+            "text": "Safety Tip: Sam should never click \"Trust\" on a public computer, like the ones at the library. He chooses \"Not now\" and signs out when he's done."
           },
           {
             "type": "text",
@@ -557,16 +574,20 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "How it works: When the box for the code appears, Sam will see a button that says \"From Messages: ######\". He just taps that button, and the iPhone types the code for him."
+            "text": "Turn On AutoFill: Go to Settings → General → AutoFill & Passwords and make sure AutoFill Passwords and Passkeys is on. Turn on Delete After Use so used codes are cleared from Messages automatically."
+          },
+          {
+            "type": "text",
+            "text": "How it works: When the box for the code appears, Sam will see a button above the keyboard that says \"From Messages\" with the code. He just taps that button, and the iPhone types the code for him."
           },
           {
             "type": "media",
             "slot": {
               "type": "video",
-              "description": "A screen recording of a login page asking for a 2FA code. A text message arrives at the top of the screen. Above the iPhone keyboard, a grey box appears with the code. The finger taps the box, and the numbers automatically fill into the website.",
+              "description": "A guide to 2FA in daily life. On Sam's home computer, a bank website asks \"Trust this browser?\" and he clicks Trust; on a library computer he clicks Not now. Then an iPhone opens Settings → General → AutoFill & Passwords to turn AutoFill on. A sign-in page asks for a code, a text message arrives, and the \"From Messages\" code above the keyboard is tapped to fill it in. It ends with a recap: trust your own devices, never on public computers, and tap From Messages.",
               "label": "Video Guide: 2FA in Your Daily Life",
               "alt": "Video guide showing when to trust a browser on a home computer, why to choose Not Now on a public computer, how to turn on AutoFill on an iPhone, and how to tap the From Messages code above the keyboard to fill it in.",
-              "src": "/module3-section3-2fa-daily-life.mp4"
+              "src": "/module3_section3.mp4"
             }
           }
         ]
@@ -632,7 +653,7 @@ export const MODULES: ModuleData[] = [
       },
       {
         "id": "3",
-        "text": "Task: How to Take Back a Key (iPhone): Use Settings → Privacy & Security to review and turn off permissions app by app."
+        "text": "Task: How to Take Back a Key (iPhone): Use Settings → Apps to pick an app and change what it is allowed to access."
       },
       {
         "id": "4",
@@ -687,10 +708,10 @@ export const MODULES: ModuleData[] = [
             "type": "media",
             "slot": {
               "type": "image",
-              "description": "Hand-drawn iPhone Settings screen for Weather App: Allow Weather App to Access lists Location (While Using), Siri & Search, Notifications, Background App Refresh, and Cellular Data with toggles.",
+              "description": "iPhone Settings screen for the Weather app: Allow Weather to Access lists Location (While Using), Siri, Search, and Cellular Data (on), followed by Temperature Unit and Locations options.",
               "label": "Weather App permissions in Settings",
-              "src": "/module-4-weather-app-permissions.png",
-              "alt": "Illustration of an iPhone showing Weather App permission settings including Location, Siri & Search, Notifications, Background App Refresh, and Cellular Data."
+              "src": "/module4.PNG",
+              "alt": "Screenshot of iPhone Settings for the Weather app showing Allow Weather to Access: Location set to While Using, Siri, Search, and Cellular Data turned on."
             }
           }
         ]
@@ -721,7 +742,7 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Path: Settings → Privacy & Security → [choose a category, e.g. Microphone or Camera]"
+            "text": "Path: Settings → Apps → [choose the app, e.g. Weather or WhatsApp]"
           },
           {
             "type": "text",
@@ -729,27 +750,36 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Privacy & Security: Scroll down and tap Privacy & Security (look for the blue hand icon)."
+            "text": "Go to Apps: Tap the Search bar at the top of Settings and type \"Apps\", or scroll down and tap Apps."
           },
           {
             "type": "text",
-            "text": "Choose a Room: Tap on a category, like Microphone or Camera."
+            "text": "Find Your App: Tap Search Apps at the top and type the app's name (for example, \"Weather\"), or scroll through the A–Z list and tap the app."
           },
           {
             "type": "text",
-            "text": "Review the List: You will see every app that has permission to use that feature."
+            "text": "See What It Can Access: The app's page lists everything it is allowed to use, such as Location, Contacts, Photos, Microphone, and Camera."
           },
           {
             "type": "text",
-            "text": "Turn it Off: Slide the green switch to grey for any app that doesn't belong there."
+            "text": "Change Location Access: Tap Location and choose While Using the App instead of Always. If the app doesn't need to know where you are, choose Never."
+          },
+          {
+            "type": "text",
+            "text": "Choose Contacts Access: For an app like WhatsApp, tap Contacts and choose Limited Access instead of Full Access. Then tap Edit Selected Contacts to pick only the people you want to share."
+          },
+          {
+            "type": "text",
+            "text": "Done: Your changes save right away. Tap the Back arrow (<) to check the next app."
           },
           {
             "type": "media",
             "slot": {
               "type": "video",
-              "description": "A slow-paced screen recording of an iPhone. It follows the path: Settings > Privacy & Security > Microphone. It shows a list of apps, and a finger toggles Off a game that was using the mic. Text overlay: You are the boss of your data.",
-              "label": "Video Guide: Privacy & Security Permissions",
-              "alt": "Video guide showing iPhone Settings, Privacy & Security, and turning off microphone access for an app."
+              "description": "A screen recording of an iPhone. It opens Settings, finds Apps using the Search bar or by scrolling, then searches for the Weather app and changes Location from Always to While Using the App. It scrolls to Calculator, then opens WhatsApp, changes Location to While Using the App, and changes Contacts from Full Access to Limited Access. It ends with quick tips: only allow what's needed, share only some contacts, and check your apps often.",
+              "label": "Video Guide: Change an App's Permissions",
+              "alt": "Video guide showing how to open Settings, go to Apps, find an app such as Weather or WhatsApp, change Location to While Using the App, and set Contacts to Limited Access on an iPhone.",
+              "src": "/module4_section3.mp4"
             }
           }
         ]
@@ -1071,15 +1101,15 @@ export const MODULES: ModuleData[] = [
         ]
       },
       {
-        "title": "Section 3: Task: Setting Up Your Passcode (iPhone)",
+        "title": "Section 3: Task: Changing Your Passcode (iPhone)",
         "blocks": [
           {
             "type": "text",
-            "text": "For Elena, setting a passcode is like locking the front door of her home. It gives her peace of mind that if her phone is lost or left behind, her private information stays protected."
+            "text": "For Elena, her passcode is the key to her front door. If she thinks someone else might know it, or it's too easy to guess, she changes it—so her private information stays protected."
           },
           {
             "type": "text",
-            "text": "Path: Settings → Face ID & Passcode → Turn Passcode On"
+            "text": "Path: Settings → Face ID & Passcode → Change Passcode"
           },
           {
             "type": "text",
@@ -1087,19 +1117,31 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Go to Face ID & Passcode: Scroll down and tap Face ID & Passcode."
+            "text": "Go to Face ID & Passcode: Scroll down and tap Face ID & Passcode, then enter your current passcode to open it."
           },
           {
             "type": "text",
-            "text": "Turn Passcode On: Tap on Turn Passcode On to begin setting up your passcode."
+            "text": "Tap Change Passcode: Scroll down and tap Change Passcode."
           },
           {
             "type": "text",
-            "text": "Create a Passcode: Enter a 6-digit passcode of your choice when prompted."
+            "text": "Enter Your Current Passcode: Type the passcode you use now to unlock your iPhone."
           },
           {
             "type": "text",
-            "text": "Tip: Avoid easy ones like 000000, 123456, or your birth year."
+            "text": "Enter a New Passcode: Type a new 6-digit passcode. To pick a 4-digit or custom code instead, tap Passcode Options."
+          },
+          {
+            "type": "text",
+            "text": "Verify Your New Passcode: Type the new passcode again. When you see \"Passcode Changed\", you're done."
+          },
+          {
+            "type": "text",
+            "text": "Forgot the new one? For the next 72 hours, your old passcode can be used to reset it."
+          },
+          {
+            "type": "text",
+            "text": "Tip: Keep it private, and avoid easy ones like 000000, 123456, or your birth year."
           },
           {
             "type": "media",
@@ -1108,7 +1150,7 @@ export const MODULES: ModuleData[] = [
               "description": "",
               "label": "Video Guide: Change Your Passcode",
               "alt": "Video guide showing how to open Face ID & Passcode on an iPhone, enter the current passcode, then enter and verify a new one, with practice rounds.",
-              "src": "/passcode-guide-detailed.mp4"
+              "src": "/module2_section3.mp4"
             }
           }
         ]
@@ -1122,7 +1164,7 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Path: Settings → Face ID & Passcode → Reset Face ID → Set up Face ID"
+            "text": "Path: Settings → Face ID & Passcode → Set Up Face ID"
           },
           {
             "type": "text",
@@ -1130,15 +1172,19 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Go to Face ID & Passcode: Scroll down and tap Face ID & Passcode."
+            "text": "Go to Face ID & Passcode: Scroll down and tap Face ID & Passcode, then enter your current passcode to open it."
           },
           {
             "type": "text",
-            "text": "Reset Face ID: Tap Reset Face ID, then select Set Up Face ID."
+            "text": "Tap Set Up Face ID: If Face ID is already set up, tap Reset Face ID first, then tap Set Up Face ID."
           },
           {
             "type": "text",
-            "text": "Follow the On-Screen Instructions: Follow the instructions on the screen to scan your face and complete the setup."
+            "text": "Scan Your Face: Position your face within the frame, then move your head slowly in a circle until the circle is complete. Your iPhone asks you to do this twice."
+          },
+          {
+            "type": "text",
+            "text": "Choose a Mask Option: Tap Use Face ID with a Mask or Don't Use Face ID with a Mask. When you see \"Face ID is Now Set Up\", you're done."
           },
           {
             "type": "media",
@@ -1147,7 +1193,7 @@ export const MODULES: ModuleData[] = [
               "description": "Video guide showing the Face ID setup steps.",
               "label": "Video Guide: Set Up Face ID",
               "alt": "Video guide showing how to set up Face ID on an iPhone: open Face ID & Passcode, start setup, move your head slowly to complete the circle, and finish.",
-              "src": "/face-id-guide-detailed.mp4"
+              "src": "/module2_section4.mp4"
             }
           }
         ]
@@ -1173,7 +1219,7 @@ export const MODULES: ModuleData[] = [
           },
           {
             "type": "text",
-            "text": "Choose Auto-Lock Time: Select 30 Seconds or 1 Minute as your preferred screen lock time."
+            "text": "Choose Auto-Lock Time: Tap 1 Minute. A check mark shows your choice. (30 Seconds works too—just avoid Never.)"
           },
           {
             "type": "media",
@@ -1182,7 +1228,7 @@ export const MODULES: ModuleData[] = [
               "description": "Video guide showing how to set Auto-Lock on an iPhone.",
               "label": "Video Guide: Set Auto-Lock",
               "alt": "Video guide showing how to open Display & Brightness on an iPhone, tap Auto-Lock, and choose 1 Minute.",
-              "src": "/auto-lock-drill-detailed.mp4"
+              "src": "/module2_section5.mp4"
             }
           }
         ]
@@ -1441,16 +1487,6 @@ export const MODULES: ModuleData[] = [
           {
             "type": "text",
             "text": "Background App Refresh: This allows apps to check for new information (like weather updates or new emails) even when you aren't using them."
-          },
-          {
-            "type": "media",
-            "slot": {
-              "type": "image",
-              "description": "Hand-drawn iPhone Settings screen for Weather App: Allow Weather App to Access lists Location (While Using), Siri & Search, Notifications, Background App Refresh, and Cellular Data with toggles.",
-              "label": "Weather App permissions in Settings",
-              "src": "/module-4-weather-app-permissions.png",
-              "alt": "Illustration of an iPhone showing Weather App permission settings including Location, Siri & Search, Notifications, Background App Refresh, and Cellular Data."
-            }
           }
         ]
       },

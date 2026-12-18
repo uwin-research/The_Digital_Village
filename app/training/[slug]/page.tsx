@@ -177,6 +177,8 @@ export default function ModulePage() {
   const isGettingComfortable = baseSlug === "getting-comfortable";
   /** iOS module 1 task sections (text size, mistakes, dark mode) use the module 2 path + steps + video layout. */
   const comfortableTaskSections = isGettingComfortable && moduleData.platform === "ios" ? [0, 2, 3] : [];
+  /** iOS module 1 gestures section: plain paragraphs with the video on the right. */
+  const comfortableSplitSections = isGettingComfortable && moduleData.platform === "ios" ? [1] : [];
   const isFirstLineOfDefence = baseSlug === "first-line-of-defence";
   const isPasswordsLoggingIn = baseSlug === "passwords-logging-in";
   const isTwoFactorAuth = baseSlug === "two-factor-auth";
@@ -742,6 +744,7 @@ export default function ModulePage() {
             >
               {!(isFirstLineOfDefence && [0, 2, 3, 4].includes(sectionIdx)) &&
                 !comfortableTaskSections.includes(sectionIdx) &&
+                !comfortableSplitSections.includes(sectionIdx) &&
                 !isTwoFactorAuth &&
                 !isAppPermissions &&
                 renderSectionHeadingWithTip(
@@ -946,7 +949,7 @@ export default function ModulePage() {
                   renderDefenceSplitSection(section, sectionIdx)
                 ) : (isTwoFactorAuth && sectionIdx === 1) || (isAppPermissions && sectionIdx === 2) ? (
                   taskPathWithVideo(section, sectionIdx)
-                ) : isTwoFactorAuth || isAppPermissions ? (
+                ) : isTwoFactorAuth || isAppPermissions || comfortableSplitSections.includes(sectionIdx) ? (
                   renderWideSplitSection(section, sectionIdx)
                 ) : isPasswordsLoggingIn && sectionIdx === 0 ? (
                   (() => {
